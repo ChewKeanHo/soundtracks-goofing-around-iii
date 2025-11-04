@@ -1,19 +1,26 @@
-# [MUSIC_TITLE_HERE] | (Holloway) Chew, Kean Ho's Soundtracks
+# Goofing Around III | (Holloway) Chew, Kean Ho's Soundtracks
 
 [![chewkeanho-soundtracks](Thumbnails/video-thumbnail.jpg)](#)
 
-[MARKETING DESCRIPTION HERE]
+This is an experimentation of adding a little bit of vocals into the series.
+That way, it will have a little bit of human touch and does not feel that
+weird emptiness.
 
 ```
-#electronicmusic #soundtrack
+#electronicmusic #soundtrack #edm #trance #dance #femalevocal
 
-DO a $(stat TO/FILE) and then remove unnecessary filesystem info HERE
+  File: Audios/Goofing-Around-III.mp3
+  Size: 16562176        Blocks: 32352      IO Block: 4096   regular file
+Access: 2025-11-04 16:07:04.525435629 +0800
+Modify: 2025-11-04 16:07:25.213534501 +0800
+Change: 2025-11-04 16:07:25.213534501 +0800
+ Birth: 2025-08-25 10:32:09.782916478 +0800
 
-On Published Date: YYYY-MM-DD
-On YouTube since : YYYY-MM-DD
+On Published Date: 2025-08-25
+On YouTube since : 2025-10-18
 ```
 
-[YouTube](#)
+[YouTube](https://www.youtube.com/watch?v=LCYSlGk9xrY)
 
 * [Agreed GIMP License](.internals/terms-of-services/GimpORG_License.pdf)
 * [Agreed GIMP Privacy Policy](.internals/privacy-policy/GimpORG-Privacy-Policy.pdf)
@@ -46,9 +53,9 @@ follows:
 
 ```
 --------------------------------------------------------------------------------
-Title  : [MUSIC_TITLE_HERE]
+Title  : Goofing Around III
 Artist : (Holloway) Chew, Kean Ho + UDIO
-SKU    : chewkeanho-soundtracks-[SKU_HERE]
+SKU    : chewkeanho-soundtracks-goofing-around-iii
 License: (Holloway) Chew, Kean Ho's Proprietary License
 Procure: Coming Soon
 --------------------------------------------------------------------------------
